@@ -1,0 +1,7 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_whatsapp" android:title="Lab 3" android:icon="@drawable/ic_whatsapp"/>
+    <item android:id="@+id/nav_instagram" android:title="CALCULATOR" android:icon="@drawable/ic_whatsapp"/>
+    <item android:id="@+id/nav_facebook" android:title="Food" android:icon="@drawable/ic_whatsapp"/>
+    <item android:id="@+id/nav_twitter" android:title="Food App" android:icon="@drawable/ic_whatsapp"/>
+    <item android:id="@+id/nav_youtube" android:title="Personalized Planner" android:icon="@drawable/ic_whatsapp"/>
+</menu>
